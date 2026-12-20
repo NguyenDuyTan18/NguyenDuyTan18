@@ -1,7 +1,7 @@
 <!-- GitHub profile README for NguyenDuyTan18 -->
 <div align="center">
 
-# Hi, I'm Nguyễn Duy Tân 👋
+# Hi, I'm Nguyen Duy Tan 👋
 
 ### Backend Development · Cybersecurity
 
